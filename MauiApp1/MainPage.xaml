@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiApp1.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label
+                Text="Zaloguj sie"
+                FontSize="28"
+                SemanticProperties.HeadingLevel="Level1" />
+            <Entry x:Name="Emaill"
+                Placeholder="E-mail"
+                Keyboard="Email"
+                PropertyChanged="TextChanged"
+            />
+            <Entry x:Name="Haslo"
+                Placeholder="Hasło"
+                Keyboard="Password"
+                PropertyChanged="TextChanged"
+                IsPassword="True"
+            />
+            <Button
+                x:Name="LoginButton"
+                Text="Zaloguj sie" 
+                Clicked="OnCounterClicked"
+                HorizontalOptions="Fill"
+                IsVisible="False"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
